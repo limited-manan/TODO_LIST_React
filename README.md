@@ -1,12 +1,42 @@
-# React + Vite
+# TODO_LIST_React
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple TODO List application built with **React** and **Vite**.
 
-Currently, two official plugins are available:
+## 🧰 Table of Contents
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- [Features](#features)  
+- [Tech Stack](#tech-stack)  
+- [Getting Started](#getting-started)  
+- [Available Scripts](#available-scripts)  
+- [Project Structure](#project-structure)  
+- [Contribution](#contribution)  
+- [License](#license)  
 
-## Expanding the ESLint configuration
+## Features
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- Add new TODO items  
+- Mark TODOs as completed  
+- Remove TODO items  
+- Simple, clean UI
+- 
+## Tech Stack
+
+- **Framework:** React  
+- **Build Tool:** Vite  
+- **Linting:** ESLint  
+- **Languages:** JavaScript (JSX), HTML, CSS  
+
+## Getting Started
+
+These instructions will help you get a copy of the project up and running on your local machine.
+
+### Prerequisites
+
+- Node.js (v14 or newer)  
+- npm or yarn  
+
+### Installation
+
+1. Clone the repository  
+   ```bash
+   git clone https://github.com/limited-manan/TODO_LIST_React.git
